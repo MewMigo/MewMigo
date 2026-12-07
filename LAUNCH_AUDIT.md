@@ -21,12 +21,12 @@ The `ai-development` branch was created from `main`. Safe frontend fixes have si
 - [ ] Review site-wide claims and guide content for accuracy; the guides page currently describes the articles as starter content needing research/update.
 - [ ] Confirm hosting path/domain and test asset paths in that environment.
 
-## Completed safe fixes on `ai-development`\n\n- [x] Home-page search now passes the entered term to `shop.html?q=...`; the shop reads the query parameter and applies it to product filtering.\n- [x] Home-page logo paths now use the same relative asset path as the other pages.\n- [x] Shared mobile navigation now exposes `aria-expanded`/`aria-controls`, updates its accessible label, closes after navigation or Escape, and is enabled on the About, Guides, and Disclosure pages as well as Home, Shop, and Quiz.\n- [x] Mobile navigation is positioned relative to its header container.\n- [ ] Browser/device interaction testing remains outstanding; these changes have been inspected in source but not tested in a live browser.\n\n## Functional and technical findings
+## Completed safe fixes on `ai-development`\n\n- [x] Home-page search now passes the entered term to `shop.html?q=...`; the shop reads the query parameter and applies it to product filtering.\n- [x] Home-page logo paths now use the same relative asset path as the other pages.\n- [x] Shared mobile navigation now exposes `aria-expanded`/`aria-controls`, updates its accessible label, closes after navigation or Escape, and is enabled on the About, Guides, and Disclosure pages as well as Home, Shop, and Quiz.\n- [x] Mobile navigation is positioned relative to its header container.\n- [x] Product finder now uses the shared product-card renderer and announces result updates with a polite live region.\n- [ ] Browser/device interaction testing remains outstanding; these changes have been inspected in source but not tested in a live browser.\n\n## Functional and technical findings
 
 - [x] Home-page search query handoff fixed on `ai-development`.
 - [x] Home-page logo now uses relative `images/mewmigo-logo.png`, consistent with other pages.
 - Shop filtering/search is implemented in `app.js`; verify it after any product-data changes.
-- Quiz renders results only after clicking its button and duplicates product-card markup inline rather than reusing the shared renderer.
+- Quiz renders results after the button is clicked and now reuses the shared product-card renderer.
 - [x] Shared mobile menu now has expanded-state and Escape/navigation close behavior; live browser testing remains outstanding.
 - Product cards currently use emoji illustrations rather than product photographs.
 - No `.github/workflows` directory, package manifest, or automated test configuration was found in the repository tree.
