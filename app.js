@@ -61,7 +61,7 @@ function initHeader(){
  });
 }
 document.addEventListener("DOMContentLoaded",()=>{
- renderProducts(PRODUCTS.slice(0,6),"#featured-products");
+ if(typeof PRODUCTS!=="undefined") renderProducts(PRODUCTS.slice(0,6),"#featured-products");
  initShop();
  initHeader();
 });
