@@ -104,6 +104,7 @@ select {
 }
 
 .nav {
+  position: relative;
   min-height: 76px;
 
   display: flex;
